@@ -1,4 +1,4 @@
-const CACHE='la-cavoute-v1-9-3-20261129-2315';
+const CACHE='la-cavoute-v1-9-4-20261129-2330';
 const CORE=['./','./index.html'];
 const OPTIONAL=['./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
 
